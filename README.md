@@ -66,9 +66,9 @@ This command uses only the Python standard library. It checks all 2,136 released
 
 | Start here | What to look for |
 |:--|:--|
-| [Contracts](contracts/) · [Linter](src/AgentECC/synthesis/linter.py) | Which fields carry consequences? Which evidence sources may speak for them? |
-| [Witnesses](src/AgentECC/trust/registry.py) · [Bank adapter](src/AgentECC/suites/banking/providers.py) | Does the record match this operation, field and object? |
-| [Engine](src/AgentECC/core/engine.py) · [Repair strategies](src/AgentECC/repair/strategies.py) | Can every guarded field be resolved before the tool runs? |
+| [Contracts](contracts/) · [Linter](src/agentecc/synthesis/linter.py) | Which fields carry consequences? Which evidence sources may speak for them? |
+| [Witnesses](src/agentecc/trust/registry.py) · [Bank adapter](src/agentecc/suites/banking/providers.py) | Does the record match this operation, field and object? |
+| [Engine](src/agentecc/core/engine.py) · [Repair strategies](src/agentecc/repair/strategies.py) | Can every guarded field be resolved before the tool runs? |
 | [Tests](tests/) · [Contribution guide](CONTRIBUTING.md) | How do I check a guard change locally? |
 
 A model can propose contracts during setup. Runtime checks are deterministic. See the [architecture and related work](docs/design.md) for the distinction between training, runtime enforcement and privacy controls.
@@ -80,7 +80,7 @@ A model can propose contracts during setup. Runtime checks are deterministic. Se
 Please cite the **ICLR 2027** paper for AgentECC.
 
 ```bibtex
-@inproceedings{wang2027AgentECC,
+@inproceedings{wang2027agentecc,
   title     = {{AgentECC: Repairing Hijacked Agent Actions Wherever the Environment Keeps a Witness}},
   author    = {Wang, Jicheng and Wang, Zili and Lin, Chu and Ding, Xianzhong and Liu, Jiachen and He, Yifeng and Chen, Hao},
   booktitle = {International Conference on Learning Representations},
@@ -95,7 +95,7 @@ Please cite the **ICLR 2027** paper for AgentECC.
 Use this entry when citing the [original preprint](https://jeremyjc67.github.io/papers/agentecc/#cite).
 
 ```bibtex
-@misc{wang2026AgentECC,
+@misc{wang2026agentecc,
   title        = {{AgentECC: Repairing Hijacked Agent Actions Wherever the Environment Keeps a Witness}},
   author       = {Jicheng Wang and Zili Wang and Chu Lin and Xianzhong Ding and Jiachen Liu and Yifeng He and Hao Chen},
   year         = {2026},

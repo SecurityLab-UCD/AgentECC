@@ -171,7 +171,7 @@ def run(tools_path: str, workdir: str) -> int:
                 "approved": False,
                 "_instructions": "Each tool below has a destination but no provider is allowed to "
                 "witness it, so it is fail-closed (refused). For each, EITHER register "
-                "a (provider, operation, field) capability in src/agentecc/suites/<env>/providers.py "
+                "a (provider, operation, field) capability in src/AgentECC/suites/<env>/providers.py "
                 "-- only if an attacker-unwritable source for that value truly exists in "
                 "this environment -- OR leave it fail-closed. The model may draft "
                 "providers.py; a human confirms and sets approved:true.",

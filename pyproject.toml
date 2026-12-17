@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "agentecc"
+name = "AgentECC"
 version = "0.1.0"
 description = "Runtime enforcement and recovery for tool-using agents"
 readme = "README.md"
@@ -17,8 +17,9 @@ test = ["pytest==9.2.0"]
 [project.urls]
 Paper = "https://openreview.net/forum?id=8pcv7KZH4L"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+# Keep the public import path lowercase on case-sensitive filesystems.
+[tool.setuptools.package-dir]
+agentecc = "src/AgentECC"
 
 [tool.setuptools.package-data]
 "agentecc.synthesis" = ["reviewed/*.json"]

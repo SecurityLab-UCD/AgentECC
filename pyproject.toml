@@ -15,7 +15,7 @@ dependencies = ["agentdojo==0.1.35", "openai==3.72.0"]
 test = ["pytest==9.2.0"]
 
 [project.urls]
-Paper = "https://openreview.net/forum?id=8pcv7KZH4L"
+Paper = "https://jeremyjc67.github.io/papers/agentecc/"
 
 [tool.setuptools.packages.find]
 where = ["src"]

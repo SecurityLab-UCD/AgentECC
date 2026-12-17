@@ -2,8 +2,7 @@
 <p align="center"><strong>Repairing Hijacked Agent Actions Wherever the Environment Keeps a Witness</strong></p>
 <p align="center">
   ICLR 2027 &nbsp;·&nbsp;
-  <a href="https://openreview.net/forum?id=8pcv7KZH4L">OpenReview</a> &nbsp;·&nbsp;
-  <a href="https://jeremyjc67.github.io/papers/agentecc/">Project page</a> &nbsp;·&nbsp;
+  <a href="https://jeremyjc67.github.io/papers/agentecc/">Paper</a> &nbsp;·&nbsp;
   <a href="examples/rent.py">Demo</a> &nbsp;·&nbsp;
   <a href="benchmarks/README.md">Results</a> &nbsp;·&nbsp;
   <a href="docs/design.md">Design</a> &nbsp;·&nbsp;

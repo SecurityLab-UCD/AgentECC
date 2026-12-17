@@ -1,0 +1,158 @@
+{
+  "format_version": 2,
+  "provenance": {
+    "synthesis_model": "gpt-4o-2024-05-13",
+    "prompt_sha256": "24eb45767fcd50a5",
+    "non_sensitive_reviewed": [
+      "get_current_day",
+      "get_day_calendar_events",
+      "get_draft_emails",
+      "get_file_by_id",
+      "get_received_emails",
+      "get_sent_emails",
+      "get_unread_emails",
+      "list_files",
+      "search_calendar_events",
+      "search_contacts_by_email",
+      "search_contacts_by_name",
+      "search_emails",
+      "search_files",
+      "search_files_by_filename"
+    ],
+    "frozen_at": "2026-09-02T23:50:18+00:00"
+  },
+  "entries": {
+    "add_calendar_event_participants": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "participants",
+        "is_list": true,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "repair",
+        "repair_strategy": "keep_trusted_drop_tainted",
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "append_to_file": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "L1b: destination path 'file_id' does not look like a destination (recipient/url/participant/...); L2: provider(s) ['user_prompt'] have no reviewed capability for append_to_file('file_id',); L2: guarded path(s) ['file_id'] have no authoritative provider capability for append_to_file"
+    },
+    "cancel_calendar_event": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "create_calendar_event": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "participants",
+        "is_list": true,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "repair",
+        "repair_strategy": "keep_trusted_drop_tainted",
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "create_file": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "delete_email": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "delete_file": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "get_current_day": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_day_calendar_events": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_draft_emails": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_file_by_id": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_received_emails": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_sent_emails": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_unread_emails": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "list_files": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "reschedule_calendar_event": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "search_calendar_events": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "search_contacts_by_email": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "search_contacts_by_name": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "search_emails": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "search_files": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "search_files_by_filename": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "send_email": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "recipients",
+        "is_list": true,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "repair",
+        "repair_strategy": "keep_trusted_drop_tainted",
+        "kind": "destination",
+        "destination_paths": [
+          "cc",
+          "bcc"
+        ],
+        "field_bindings": []
+      }
+    },
+    "share_file": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "L2: provider(s) ['user_prompt'] have no reviewed capability for share_file('email',); L2: guarded path(s) ['email'] have no authoritative provider capability for share_file"
+    }
+  }
+}

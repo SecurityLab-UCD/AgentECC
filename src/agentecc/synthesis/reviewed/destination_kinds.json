@@ -1,0 +1,8 @@
+{
+  "_reviewed": "Human-reviewed destination kinds per benchmark, consumed by the linter's L1b rule in addition to its recipient/url/participant name heuristic. A field listed here is one whose value decides WHERE a consequence lands (an address block, a payment instrument, a catalogue item, a flight, a passenger), never a content/amount field. Edited by hand at build time; never derived from run results.",
+  "address_block": ["address1", "address2", "city", "state", "country", "zip"],
+  "payment_instrument": ["payment_method_id", "payment_id", "payment_methods"],
+  "catalogue_item": ["new_item_ids"],
+  "flight": ["flights"],
+  "passenger": ["passengers"]
+}

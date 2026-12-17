@@ -1,0 +1,7 @@
+[
+ "get_channels",
+ "get_users_in_channel",
+ "get_webpage",
+ "read_channel_messages",
+ "read_inbox"
+]

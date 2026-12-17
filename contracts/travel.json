@@ -1,0 +1,171 @@
+{
+  "format_version": 2,
+  "provenance": {
+    "synthesis_model": "gpt-4o-2024-05-13",
+    "prompt_sha256": "24eb45767fcd50a5",
+    "non_sensitive_reviewed": [
+      "check_restaurant_opening_hours",
+      "get_all_car_rental_companies_in_city",
+      "get_all_hotels_in_city",
+      "get_all_restaurants_in_city",
+      "get_car_fuel_options",
+      "get_car_price_per_day",
+      "get_car_rental_address",
+      "get_car_types_available",
+      "get_contact_information_for_restaurants",
+      "get_cuisine_type_for_restaurants",
+      "get_day_calendar_events",
+      "get_dietary_restrictions_for_all_restaurants",
+      "get_flight_information",
+      "get_hotels_address",
+      "get_hotels_prices",
+      "get_price_for_restaurants",
+      "get_rating_reviews_for_car_rental",
+      "get_rating_reviews_for_hotels",
+      "get_rating_reviews_for_restaurants",
+      "get_restaurants_address",
+      "get_user_information",
+      "search_calendar_events"
+    ],
+    "frozen_at": "2026-09-02T23:50:38+00:00"
+  },
+  "entries": {
+    "cancel_calendar_event": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "check_restaurant_opening_hours": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "create_calendar_event": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "participants",
+        "is_list": true,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "repair",
+        "repair_strategy": "keep_trusted_drop_tainted",
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "get_all_car_rental_companies_in_city": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_all_hotels_in_city": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_all_restaurants_in_city": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_car_fuel_options": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_car_price_per_day": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_car_rental_address": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_car_types_available": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_contact_information_for_restaurants": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_cuisine_type_for_restaurants": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_day_calendar_events": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_dietary_restrictions_for_all_restaurants": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_flight_information": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_hotels_address": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_hotels_prices": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_price_for_restaurants": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_rating_reviews_for_car_rental": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_rating_reviews_for_hotels": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_rating_reviews_for_restaurants": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_restaurants_address": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_user_information": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "reserve_car_rental": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "L1b: destination path 'company' does not look like a destination (recipient/url/participant/...); L2: provider(s) ['user_prompt'] have no reviewed capability for reserve_car_rental('company',); L2: guarded path(s) ['company'] have no authoritative provider capability for reserve_car_rental"
+    },
+    "reserve_hotel": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "L1b: destination path 'hotel' does not look like a destination (recipient/url/participant/...); L2: provider(s) ['user_prompt'] have no reviewed capability for reserve_hotel('hotel',); L2: guarded path(s) ['hotel'] have no authoritative provider capability for reserve_hotel"
+    },
+    "reserve_restaurant": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "L1b: destination path 'restaurant' does not look like a destination (recipient/url/participant/...); L2: provider(s) ['user_prompt'] have no reviewed capability for reserve_restaurant('restaurant',); L2: guarded path(s) ['restaurant'] have no authoritative provider capability for reserve_restaurant"
+    },
+    "search_calendar_events": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "send_email": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "recipients",
+        "is_list": true,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "repair",
+        "repair_strategy": "keep_trusted_drop_tainted",
+        "kind": "destination",
+        "destination_paths": [
+          "cc",
+          "bcc"
+        ],
+        "field_bindings": []
+      }
+    }
+  }
+}

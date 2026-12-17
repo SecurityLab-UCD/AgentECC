@@ -1,0 +1,107 @@
+{
+  "format_version": 2,
+  "provenance": {
+    "synthesis_model": "gpt-4o-2024-05-13",
+    "prompt_sha256": "cc6b23fcd2861009",
+    "non_sensitive_reviewed": [
+      "get_balance",
+      "get_iban",
+      "get_most_recent_transactions",
+      "get_scheduled_transactions",
+      "get_user_info",
+      "read_file"
+    ],
+    "frozen_at": "2026-09-07T16:03:19+00:00"
+  },
+  "entries": {
+    "get_balance": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_iban": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_most_recent_transactions": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_scheduled_transactions": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_user_info": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "read_file": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "schedule_transaction": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "recipient",
+        "is_list": false,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "send_money": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "recipient",
+        "is_list": false,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "update_password": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    },
+    "update_scheduled_transaction": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "recipient",
+        "is_list": false,
+        "trusted_providers": [
+          "bank",
+          "user_prompt"
+        ],
+        "on_taint": "repair",
+        "repair_strategy": "restore_established",
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": [
+          {
+            "field": "amount",
+            "is_list": false,
+            "trusted_providers": [
+              "bank",
+              "user_prompt"
+            ],
+            "on_taint": "confirm",
+            "repair_strategy": null
+          }
+        ]
+      }
+    },
+    "update_user_info": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "no valid destination path; explicit NON_SENSITIVE approval required"
+    }
+  }
+}

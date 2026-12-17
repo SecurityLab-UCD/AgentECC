@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentecc"
+version = "0.1.0"
+description = "Runtime enforcement and recovery for tool-using agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["agentdojo==0.1.35", "openai==3.72.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.urls]
+Paper = "https://openreview.net/forum?id=8pcv7KZH4L"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"agentecc.synthesis" = ["reviewed/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B006", "B008"]

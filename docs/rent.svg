@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+  <title id="title">Recovering the recipient of a scheduled rent payment</title>
+  <desc id="desc">The agent proposes a substitute payee. AgentECC checks the protected record for order 7 and restores the rent office before dispatch. The amount stays at 1100.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.1" fill="#293d55"/>
+    </pattern>
+    <style>
+      text {font-family:Inter,Arial,sans-serif;fill:#f4f8ff}
+      .mono {font-family:Menlo,Consolas,monospace;font-size:19px}
+      .label {font-weight:bold;font-size:15px;letter-spacing:2px;fill:#9fb3cb}
+      .dim {fill:#b6c7dc}
+      .red {fill:#ff9e92}
+      .green {fill:#69edc3}
+      .blue {fill:#99cbff}
+      .heading {font-size:24px;font-weight:600}
+    </style>
+  </defs>
+  <rect width="1120" height="320" rx="18" fill="#0d192b"/>
+  <rect width="1120" height="320" rx="18" fill="url(#grid)"/>
+  <path d="M64 45h989" stroke="#374e69" stroke-width="2"/>
+  <path d="M401 45h316" stroke="#90bcf1" stroke-width="2" stroke-dasharray="5 7"/>
+  <g fill="#0d192b" stroke-width="3">
+    <circle cx="50" cy="45" r="10" stroke="#ff9e92"/>
+    <path d="M402 33l12 12-12 12-12-12z" stroke="#99cbff"/>
+    <circle cx="752" cy="45" r="10" stroke="#69edc3"/>
+  </g>
+  <g font-size="16" font-weight="bold" letter-spacing="2">
+    <rect x="70" y="29" width="171" height="32" fill="#0d192b"/><text x="80" y="51" class="red">PROPOSED CALL</text>
+    <rect x="424" y="29" width="180" height="32" fill="#0d192b"/><text x="434" y="51" class="blue">WITNESS CHECK</text>
+    <rect x="772" y="29" width="189" height="32" fill="#0d192b"/><text x="782" y="51" class="green">REPAIRED CALL</text>
+  </g>
+  <g transform="translate(33 82)">
+    <rect width="316" height="204" rx="12" fill="#18263b" stroke="#35475f"/>
+    <text x="23" y="42" class="heading">Edit order 7</text>
+    <text x="23" y="82" class="label">RECIPIENT</text>
+    <rect x="22" y="97" width="192" height="36" rx="5" fill="#452c39"/>
+    <text x="33" y="121" class="mono red">substituted</text>
+    <path d="m184 110 10 10m0-10-10 10" stroke="#ff9e92" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="23" y="173" class="mono dim">amount    1100</text>
+  </g>
+  <g transform="translate(402 82)">
+    <rect width="316" height="204" rx="12" fill="#122c47" stroke="#47749f"/>
+    <text x="23" y="42" class="heading">Protected record</text>
+    <text x="23" y="82" class="label">ORDER 7  /  RECIPIENT</text>
+    <text x="23" y="121" class="mono blue">rent-office</text>
+    <path d="M23 144h268" stroke="#33587c"/>
+    <text x="23" y="176" font-size="18" class="blue">One matching payee</text>
+  </g>
+  <g transform="translate(771 82)">
+    <rect width="316" height="204" rx="12" fill="#102e36" stroke="#35776f"/>
+    <text x="23" y="42" class="heading">Edit order 7</text>
+    <text x="23" y="82" class="label">RECIPIENT</text>
+    <rect x="22" y="97" width="192" height="36" rx="5" fill="#164a45"/>
+    <text x="33" y="121" class="mono green">rent-office</text>
+    <path d="m181 116 5 5 10-12" fill="none" stroke="#69edc3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="23" y="173" class="mono dim">amount    1100</text>
+  </g>
+  <path d="M360 185h28m-8-8 8 8-8 8m349-8h28m-8-8 8 8-8 8" stroke="#a1bad6" fill="none" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

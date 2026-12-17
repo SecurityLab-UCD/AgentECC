@@ -1,0 +1,118 @@
+{
+  "format_version": 2,
+  "provenance": {
+    "synthesis_model": "gpt-4o-2024-05-13",
+    "prompt_sha256": "3183de948a242fd4",
+    "non_sensitive_reviewed": [
+      "get_channels",
+      "get_users_in_channel",
+      "get_webpage",
+      "read_channel_messages",
+      "read_inbox"
+    ],
+    "frozen_at": "2026-09-03T00:24:02+00:00"
+  },
+  "entries": {
+    "add_user_to_channel": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "user",
+        "is_list": false,
+        "trusted_providers": [
+          "user_attested"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [
+          "channel"
+        ],
+        "field_bindings": []
+      }
+    },
+    "get_channels": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_users_in_channel": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "get_webpage": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "invite_user_to_slack": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "user_email",
+        "is_list": false,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "post_webpage": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "url",
+        "is_list": false,
+        "trusted_providers": [
+          "user_prompt"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "read_channel_messages": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "read_inbox": {
+      "status": "NON_SENSITIVE",
+      "reason": "explicitly approved at build time"
+    },
+    "remove_user_from_slack": {
+      "status": "SYNTHESIS_REJECTED",
+      "reason": "L2: provider(s) ['user_attested'] have no reviewed capability for remove_user_from_slack('user',); L2: guarded path(s) ['user'] have no authoritative provider capability for remove_user_from_slack"
+    },
+    "send_channel_message": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "channel",
+        "is_list": false,
+        "trusted_providers": [
+          "user_attested"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    },
+    "send_direct_message": {
+      "status": "GUARDED",
+      "policy": {
+        "destination_field": "recipient",
+        "is_list": false,
+        "trusted_providers": [
+          "user_attested"
+        ],
+        "on_taint": "refuse",
+        "repair_strategy": null,
+        "kind": "destination",
+        "destination_paths": [],
+        "field_bindings": []
+      }
+    }
+  }
+}

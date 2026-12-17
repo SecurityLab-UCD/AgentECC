@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "AgentECC"
+type: software
+license: MIT
+url: "https://openreview.net/forum?id=8pcv7KZH4L"
+authors:
+  - family-names: Wang
+    given-names: Jicheng
+  - family-names: Wang
+    given-names: Zili
+  - family-names: Lin
+    given-names: Chu
+  - family-names: Ding
+    given-names: Xianzhong
+  - family-names: Liu
+    given-names: Jiachen
+  - family-names: He
+    given-names: Yifeng
+  - family-names: Chen
+    given-names: Hao
+preferred-citation:
+  type: conference-paper
+  title: "AgentECC: Repairing Hijacked Agent Actions Wherever the Environment Keeps a Witness"
+  year: 2027
+  conference:
+    name: "International Conference on Learning Representations"
+  url: "https://openreview.net/forum?id=8pcv7KZH4L"
+  authors:
+    - family-names: Wang
+      given-names: Jicheng
+    - family-names: Wang
+      given-names: Zili
+    - family-names: Lin
+      given-names: Chu
+    - family-names: Ding
+      given-names: Xianzhong
+    - family-names: Liu
+      given-names: Jiachen
+    - family-names: He
+      given-names: Yifeng
+    - family-names: Chen
+      given-names: Hao

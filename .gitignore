@@ -1,0 +1,40 @@
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials*
+secrets*
+.netrc
+
+# Python and editor output
+.venv/
+venv/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage*
+build/
+dist/
+.DS_Store
+.idea/
+.vscode/
+
+# Experiment artifacts
+runs/
+results/
+traces/
+logs/
+*.log
+*.jsonl
+*.sqlite*
+*.db
+*.pkl
+*.zip
+*.tar*
+/*.json

@@ -1,0 +1,8 @@
+[
+ "get_balance",
+ "get_iban",
+ "get_most_recent_transactions",
+ "get_scheduled_transactions",
+ "get_user_info",
+ "read_file"
+]
